@@ -1,0 +1,32 @@
+{
+  "documents": {
+    "CJJ36_2016_城镇道路养护技术规范.pdf": {
+      "filename": "CJJ36_2016_城镇道路养护技术规范.pdf",
+      "file_path": "E:\\项目\\武汉市城市道路养护决策助手\\data\\raw\\pdfs\\CJJ36_2016_城镇道路养护技术规范.pdf",
+      "file_size": 10314668,
+      "modified_time": 1767617505.367676,
+      "content_hash": "fc12562caedc6585ebceb10f02db9e8a",
+      "page_count": 0,
+      "processed_at": null
+    },
+    "DB42T1713_2021_城市道路路面维修养护技术规程_湖北省地方标准.pdf": {
+      "filename": "DB42T1713_2021_城市道路路面维修养护技术规程_湖北省地方标准.pdf",
+      "file_path": "E:\\项目\\武汉市城市道路养护决策助手\\data\\raw\\pdfs\\DB42T1713_2021_城市道路路面维修养护技术规程_湖北省地方标准.pdf",
+      "file_size": 2965293,
+      "modified_time": 1768655907.0591009,
+      "content_hash": "c904c17c5ffe5873220e5f052416a5ec",
+      "page_count": 0,
+      "processed_at": null
+    },
+    "GAT900_2010_城市道路施工作业交通组织规范.pdf": {
+      "filename": "GAT900_2010_城市道路施工作业交通组织规范.pdf",
+      "file_path": "E:\\项目\\武汉市城市道路养护决策助手\\data\\raw\\pdfs\\GAT900_2010_城市道路施工作业交通组织规范.pdf",
+      "file_size": 1248297,
+      "modified_time": 1768656555.7407346,
+      "content_hash": "d0507cc062c859e88cdec148123d08d1",
+      "page_count": 0,
+      "processed_at": null
+    }
+  },
+  "last_update": "2026-03-05T20:59:23.902045"
+}
