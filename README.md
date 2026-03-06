@@ -341,7 +341,11 @@ export HF_ENDPOINT=https://hf-mirror.com
 
 ## 📊 系统截图
 
-（可以在这里添加系统截图）
+### 主界面
+
+![主界面](images/screenshot-main.png)
+
+*智能问答界面，支持多会话管理*
 
 ---
 
